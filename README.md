@@ -1,6 +1,6 @@
 ### Hi, I'm Dmitriy Dobrovolskiy
 
-I've been writing software for 23 years: firmware, desktop tools in plain C, full-stack web, and now AI agents that work **inside** the CAD programs engineers already use.
+I build things. Born to one of the Soviet Union’s first software developers, I grew up surrounded by big, bulky Soviet and IBM computers.
 
 **What I'm building**
 
