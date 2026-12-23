@@ -8,9 +8,18 @@ I build things. Born to one of the Soviet Union’s first software developers, I
 
 [Watch the 37-second demo](https://github.com/dvdobrovolskiy/AutoGAD#eight-agents-draw-a-villa-in-autocad) · [Set up AutoGAD for AutoCAD 2025 or 2026](https://dobrovolskiy.com/autogad?utm_source=github&utm_medium=profile&utm_campaign=villa37&utm_content=setup#install)
 
-Try this in a blank drawing with your agent connected through local MCP.
+**Can your agent spot the drafting error?** [Download the test drawing (DXF, 18 KB)](https://raw.githubusercontent.com/dvdobrovolskiy/dvdobrovolskiy/main/room-check-01.dxf). Open a copy in AutoCAD and ask your connected agent to check the brief.
 
-> Draw a 4 m × 5 m room. Place a 900 mm door in the middle of the south wall. Dimension the room, check the opening width and save a new DWG.
+> The room should measure 4,000 × 5,000 mm with a 900 mm opening centred on the south wall. Measure the drawing first. Report any discrepancies, fix only the opening and save a new DWG.
+
+<details>
+<summary>Check the result</summary>
+
+The opening starts at 1,500 mm and ends at 2,300 mm. It is 800 mm wide and its centre is 100 mm too far left. The corrected endpoints should be (1550, 0) and (2450, 0). Both wall segments should measure 1,550 mm. Check the geometry with DIST.
+
+</details>
+
+[Попробовать AutoGAD на русском](https://dobrovolskiy.com/ru/autogad?utm_source=github&utm_medium=profile&utm_campaign=villa37&utm_content=ru#install) · Скачайте DXF выше и попросите агента проверить ширину проёма и его положение относительно центра стены.
 
 **What I'm building**
 
